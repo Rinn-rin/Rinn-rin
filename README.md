@@ -1,16 +1,20 @@
-## Hi there 👋
+# Rinn-rin
+## Hi, I'm Arina! 👋
+![](https://media.tenor.com/QJU7AAAG91QAAAAm/aesthetic-pink.webp)
 
-<!--
-**Rinn-rin/Rinn-rin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year student studying **Information Systems and Technologies**.  
+I'm 18 years old and I'm actively diving into the world of development.  
+I am also interested in web design and graphic design
+## 🛠️ Current tech stack
+*   Programming languages:
+    ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+    ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+    ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 
-Here are some ideas to get you started:
+*  Tools:
+    [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)]()
+    [![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)]()
+  ## 📫 Contact me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Bebrik_nn)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ArinaShekerbekova@gmail.com)
